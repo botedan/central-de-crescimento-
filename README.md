@@ -4,5 +4,6 @@ Painel de crescimento da Ana Clara (@anaclarasud): Instagram, TikTok, YouTube, M
 
 - `index.html`: o painel (página única, React + htm).
 - `shp.js`: leitura de prints semanais da Shopee, balanço por produto e lançamento automático da comissão dos marketplaces no Financeiro. Precisa ficar na mesma pasta do `index.html`.
+- `perfil.js`: aba "Meu perfil", a ficha que alimenta todas as IAs do painel. Também fica na mesma pasta do `index.html`.
 
-O painel roda como artefato no Claude (claude.ai). Esta é uma cópia de 18/12/2026.
+O painel roda como artefato no Claude (claude.ai). Última atualização: 20/12/2026.
